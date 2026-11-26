@@ -1,0 +1,693 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2257D7AC30B6E55C00DAF7A5 /* KeyVaultApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D7AB30B6E55C00DAF7A5 /* KeyVaultApp.swift */; };
+		2257D7B030B6E55D00DAF7A5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2257D7AF30B6E55D00DAF7A5 /* Assets.xcassets */; };
+		2257D7B330B6E55D00DAF7A5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2257D7B230B6E55D00DAF7A5 /* Preview Assets.xcassets */; };
+		2257D7BD30B6E55E00DAF7A5 /* KeyVaultTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D7BC30B6E55E00DAF7A5 /* KeyVaultTests.swift */; };
+		2257D7C730B6E55E00DAF7A5 /* KeyVaultUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D7C630B6E55E00DAF7A5 /* KeyVaultUITests.swift */; };
+		2257D7C930B6E55E00DAF7A5 /* KeyVaultUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D7C830B6E55E00DAF7A5 /* KeyVaultUITestsLaunchTests.swift */; };
+		2257D81330B6E55C00DAF7A5 /* Account.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D81230B6E55C00DAF7A5 /* Account.swift */; };
+		2257D81530B6E55C00DAF7A5 /* Tip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D81430B6E55C00DAF7A5 /* Tip.swift */; };
+		2257D81C30B6E55C00DAF7A5 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D81B30B6E55C00DAF7A5 /* AuthManager.swift */; };
+		2257D81E30B6E55C00DAF7A5 /* VaultStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D81D30B6E55C00DAF7A5 /* VaultStore.swift */; };
+		2257D82130B6E55C00DAF7A5 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D82030B6E55C00DAF7A5 /* AuthView.swift */; };
+		2257D82330B6E55C00DAF7A5 /* VaultListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D82230B6E55C00DAF7A5 /* VaultListView.swift */; };
+		2257D82530B6E55C00DAF7A5 /* AddAccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D82430B6E55C00DAF7A5 /* AddAccountView.swift */; };
+		2257D82730B6E55C00DAF7A5 /* AccountDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D82630B6E55C00DAF7A5 /* AccountDetailView.swift */; };
+		2257D82930B6E55C00DAF7A5 /* TipsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2257D82830B6E55C00DAF7A5 /* TipsView.swift */; };
+		2257D82B30B6E55C00DAF7A5 /* tips.json in Resources */ = {isa = PBXBuildFile; fileRef = 2257D82A30B6E55C00DAF7A5 /* tips.json */; };
+		2257D82D30B6E55C00DAF7A5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 2257D82C30B6E55C00DAF7A5 /* GoogleService-Info.plist */; };
+		2270CF0130B837BF00D9D638 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 2270CF0030B837BF00D9D638 /* FirebaseAuth */; };
+		2270CF0330B837BF00D9D638 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 2270CF0230B837BF00D9D638 /* FirebaseFirestore */; };
+		2270CF3B30B83D2800D9D638 /* EditAccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2270CF3A30B83D2800D9D638 /* EditAccountView.swift */; };
+		2270CF3D30B83F5500D9D638 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2270CF3C30B83F5500D9D638 /* ProfileStore.swift */; };
+		2270CF3F30B83FC700D9D638 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2270CF3E30B83FC700D9D638 /* SettingsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2257D7B930B6E55E00DAF7A5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2257D7A030B6E55C00DAF7A5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2257D7A730B6E55C00DAF7A5;
+			remoteInfo = KeyVault;
+		};
+		2257D7C330B6E55E00DAF7A5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2257D7A030B6E55C00DAF7A5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2257D7A730B6E55C00DAF7A5;
+			remoteInfo = KeyVault;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2257D7A830B6E55C00DAF7A5 /* KeyVault.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeyVault.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2257D7AB30B6E55C00DAF7A5 /* KeyVaultApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyVaultApp.swift; sourceTree = "<group>"; };
+		2257D7AF30B6E55D00DAF7A5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2257D7B230B6E55D00DAF7A5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		2257D7B830B6E55E00DAF7A5 /* KeyVaultTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KeyVaultTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2257D7BC30B6E55E00DAF7A5 /* KeyVaultTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyVaultTests.swift; sourceTree = "<group>"; };
+		2257D7C230B6E55E00DAF7A5 /* KeyVaultUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KeyVaultUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2257D7C630B6E55E00DAF7A5 /* KeyVaultUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyVaultUITests.swift; sourceTree = "<group>"; };
+		2257D7C830B6E55E00DAF7A5 /* KeyVaultUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyVaultUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		2257D81230B6E55C00DAF7A5 /* Account.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account.swift; sourceTree = "<group>"; };
+		2257D81430B6E55C00DAF7A5 /* Tip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tip.swift; sourceTree = "<group>"; };
+		2257D81B30B6E55C00DAF7A5 /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		2257D81D30B6E55C00DAF7A5 /* VaultStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultStore.swift; sourceTree = "<group>"; };
+		2257D82030B6E55C00DAF7A5 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		2257D82230B6E55C00DAF7A5 /* VaultListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultListView.swift; sourceTree = "<group>"; };
+		2257D82430B6E55C00DAF7A5 /* AddAccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAccountView.swift; sourceTree = "<group>"; };
+		2257D82630B6E55C00DAF7A5 /* AccountDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountDetailView.swift; sourceTree = "<group>"; };
+		2257D82830B6E55C00DAF7A5 /* TipsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipsView.swift; sourceTree = "<group>"; };
+		2257D82A30B6E55C00DAF7A5 /* tips.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tips.json; sourceTree = "<group>"; };
+		2257D82C30B6E55C00DAF7A5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		2270CF3A30B83D2800D9D638 /* EditAccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditAccountView.swift; sourceTree = "<group>"; };
+		2270CF3C30B83F5500D9D638 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		2270CF3E30B83FC700D9D638 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2257D7A530B6E55C00DAF7A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2270CF0130B837BF00D9D638 /* FirebaseAuth in Frameworks */,
+				2270CF0330B837BF00D9D638 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2257D7B530B6E55E00DAF7A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2257D7BF30B6E55E00DAF7A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2257D79F30B6E55C00DAF7A5 = {
+			isa = PBXGroup;
+			children = (
+				2257D7AA30B6E55C00DAF7A5 /* KeyVault */,
+				2257D7BB30B6E55E00DAF7A5 /* KeyVaultTests */,
+				2257D7C530B6E55E00DAF7A5 /* KeyVaultUITests */,
+				2257D7A930B6E55C00DAF7A5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2257D7A930B6E55C00DAF7A5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2257D7A830B6E55C00DAF7A5 /* KeyVault.app */,
+				2257D7B830B6E55E00DAF7A5 /* KeyVaultTests.xctest */,
+				2257D7C230B6E55E00DAF7A5 /* KeyVaultUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2257D7AA30B6E55C00DAF7A5 /* KeyVault */ = {
+			isa = PBXGroup;
+			children = (
+				2257D7AB30B6E55C00DAF7A5 /* KeyVaultApp.swift */,
+				2257D81130B6E55C00DAF7A5 /* Models */,
+				2257D81630B6E55C00DAF7A5 /* Services */,
+				2257D81F30B6E55C00DAF7A5 /* Views */,
+				2257D82A30B6E55C00DAF7A5 /* tips.json */,
+				2257D82C30B6E55C00DAF7A5 /* GoogleService-Info.plist */,
+				2257D7AF30B6E55D00DAF7A5 /* Assets.xcassets */,
+				2257D7B130B6E55D00DAF7A5 /* Preview Content */,
+			);
+			path = KeyVault;
+			sourceTree = "<group>";
+		};
+		2257D7B130B6E55D00DAF7A5 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				2257D7B230B6E55D00DAF7A5 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		2257D7BB30B6E55E00DAF7A5 /* KeyVaultTests */ = {
+			isa = PBXGroup;
+			children = (
+				2257D7BC30B6E55E00DAF7A5 /* KeyVaultTests.swift */,
+			);
+			path = KeyVaultTests;
+			sourceTree = "<group>";
+		};
+		2257D7C530B6E55E00DAF7A5 /* KeyVaultUITests */ = {
+			isa = PBXGroup;
+			children = (
+				2257D7C630B6E55E00DAF7A5 /* KeyVaultUITests.swift */,
+				2257D7C830B6E55E00DAF7A5 /* KeyVaultUITestsLaunchTests.swift */,
+			);
+			path = KeyVaultUITests;
+			sourceTree = "<group>";
+		};
+		2257D81130B6E55C00DAF7A5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2257D81230B6E55C00DAF7A5 /* Account.swift */,
+				2257D81430B6E55C00DAF7A5 /* Tip.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2257D81630B6E55C00DAF7A5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2257D81B30B6E55C00DAF7A5 /* AuthManager.swift */,
+				2270CF3C30B83F5500D9D638 /* ProfileStore.swift */,
+				2257D81D30B6E55C00DAF7A5 /* VaultStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2257D81F30B6E55C00DAF7A5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2257D82030B6E55C00DAF7A5 /* AuthView.swift */,
+				2270CF3A30B83D2800D9D638 /* EditAccountView.swift */,
+				2257D82230B6E55C00DAF7A5 /* VaultListView.swift */,
+				2257D82430B6E55C00DAF7A5 /* AddAccountView.swift */,
+				2257D82630B6E55C00DAF7A5 /* AccountDetailView.swift */,
+				2257D82830B6E55C00DAF7A5 /* TipsView.swift */,
+				2270CF3E30B83FC700D9D638 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2257D7A730B6E55C00DAF7A5 /* KeyVault */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2257D7CC30B6E55E00DAF7A5 /* Build configuration list for PBXNativeTarget "KeyVault" */;
+			buildPhases = (
+				2257D7A430B6E55C00DAF7A5 /* Sources */,
+				2257D7A530B6E55C00DAF7A5 /* Frameworks */,
+				2257D7A630B6E55C00DAF7A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeyVault;
+			packageProductDependencies = (
+				2270CF0030B837BF00D9D638 /* FirebaseAuth */,
+				2270CF0230B837BF00D9D638 /* FirebaseFirestore */,
+			);
+			productName = KeyVault;
+			productReference = 2257D7A830B6E55C00DAF7A5 /* KeyVault.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2257D7B730B6E55E00DAF7A5 /* KeyVaultTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2257D7CF30B6E55E00DAF7A5 /* Build configuration list for PBXNativeTarget "KeyVaultTests" */;
+			buildPhases = (
+				2257D7B430B6E55E00DAF7A5 /* Sources */,
+				2257D7B530B6E55E00DAF7A5 /* Frameworks */,
+				2257D7B630B6E55E00DAF7A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2257D7BA30B6E55E00DAF7A5 /* PBXTargetDependency */,
+			);
+			name = KeyVaultTests;
+			productName = KeyVaultTests;
+			productReference = 2257D7B830B6E55E00DAF7A5 /* KeyVaultTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2257D7C130B6E55E00DAF7A5 /* KeyVaultUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2257D7D230B6E55E00DAF7A5 /* Build configuration list for PBXNativeTarget "KeyVaultUITests" */;
+			buildPhases = (
+				2257D7BE30B6E55E00DAF7A5 /* Sources */,
+				2257D7BF30B6E55E00DAF7A5 /* Frameworks */,
+				2257D7C030B6E55E00DAF7A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2257D7C430B6E55E00DAF7A5 /* PBXTargetDependency */,
+			);
+			name = KeyVaultUITests;
+			productName = KeyVaultUITests;
+			productReference = 2257D7C230B6E55E00DAF7A5 /* KeyVaultUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2257D7A030B6E55C00DAF7A5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1410;
+				LastUpgradeCheck = 1410;
+				TargetAttributes = {
+					2257D7A730B6E55C00DAF7A5 = {
+						CreatedOnToolsVersion = 14.1;
+					};
+					2257D7B730B6E55E00DAF7A5 = {
+						CreatedOnToolsVersion = 14.1;
+						TestTargetID = 2257D7A730B6E55C00DAF7A5;
+					};
+					2257D7C130B6E55E00DAF7A5 = {
+						CreatedOnToolsVersion = 14.1;
+						TestTargetID = 2257D7A730B6E55C00DAF7A5;
+					};
+				};
+			};
+			buildConfigurationList = 2257D7A330B6E55C00DAF7A5 /* Build configuration list for PBXProject "KeyVault" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2257D79F30B6E55C00DAF7A5;
+			packageReferences = (
+				2270CEFF30B837BF00D9D638 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 2257D7A930B6E55C00DAF7A5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2257D7A730B6E55C00DAF7A5 /* KeyVault */,
+				2257D7B730B6E55E00DAF7A5 /* KeyVaultTests */,
+				2257D7C130B6E55E00DAF7A5 /* KeyVaultUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2257D7A630B6E55C00DAF7A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2257D7B330B6E55D00DAF7A5 /* Preview Assets.xcassets in Resources */,
+				2257D7B030B6E55D00DAF7A5 /* Assets.xcassets in Resources */,
+				2257D82B30B6E55C00DAF7A5 /* tips.json in Resources */,
+				2257D82D30B6E55C00DAF7A5 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2257D7B630B6E55E00DAF7A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2257D7C030B6E55E00DAF7A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2257D7A430B6E55C00DAF7A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2257D7AC30B6E55C00DAF7A5 /* KeyVaultApp.swift in Sources */,
+				2270CF3B30B83D2800D9D638 /* EditAccountView.swift in Sources */,
+				2257D81330B6E55C00DAF7A5 /* Account.swift in Sources */,
+				2257D81530B6E55C00DAF7A5 /* Tip.swift in Sources */,
+				2257D81C30B6E55C00DAF7A5 /* AuthManager.swift in Sources */,
+				2257D81E30B6E55C00DAF7A5 /* VaultStore.swift in Sources */,
+				2257D82130B6E55C00DAF7A5 /* AuthView.swift in Sources */,
+				2257D82330B6E55C00DAF7A5 /* VaultListView.swift in Sources */,
+				2257D82530B6E55C00DAF7A5 /* AddAccountView.swift in Sources */,
+				2257D82730B6E55C00DAF7A5 /* AccountDetailView.swift in Sources */,
+				2257D82930B6E55C00DAF7A5 /* TipsView.swift in Sources */,
+				2270CF3D30B83F5500D9D638 /* ProfileStore.swift in Sources */,
+				2270CF3F30B83FC700D9D638 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2257D7B430B6E55E00DAF7A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2257D7BD30B6E55E00DAF7A5 /* KeyVaultTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2257D7BE30B6E55E00DAF7A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2257D7C930B6E55E00DAF7A5 /* KeyVaultUITestsLaunchTests.swift in Sources */,
+				2257D7C730B6E55E00DAF7A5 /* KeyVaultUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2257D7BA30B6E55E00DAF7A5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2257D7A730B6E55C00DAF7A5 /* KeyVault */;
+			targetProxy = 2257D7B930B6E55E00DAF7A5 /* PBXContainerItemProxy */;
+		};
+		2257D7C430B6E55E00DAF7A5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2257D7A730B6E55C00DAF7A5 /* KeyVault */;
+			targetProxy = 2257D7C330B6E55E00DAF7A5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2257D7CA30B6E55E00DAF7A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2257D7CB30B6E55E00DAF7A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2257D7CD30B6E55E00DAF7A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KeyVault/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadid.KeyVault;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2257D7CE30B6E55E00DAF7A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"KeyVault/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadid.KeyVault;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2257D7D030B6E55E00DAF7A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadid.KeyVaultTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KeyVault.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KeyVault";
+			};
+			name = Debug;
+		};
+		2257D7D130B6E55E00DAF7A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadid.KeyVaultTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KeyVault.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KeyVault";
+			};
+			name = Release;
+		};
+		2257D7D330B6E55E00DAF7A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadid.KeyVaultUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = KeyVault;
+			};
+			name = Debug;
+		};
+		2257D7D430B6E55E00DAF7A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sadid.KeyVaultUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = KeyVault;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2257D7A330B6E55C00DAF7A5 /* Build configuration list for PBXProject "KeyVault" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2257D7CA30B6E55E00DAF7A5 /* Debug */,
+				2257D7CB30B6E55E00DAF7A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2257D7CC30B6E55E00DAF7A5 /* Build configuration list for PBXNativeTarget "KeyVault" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2257D7CD30B6E55E00DAF7A5 /* Debug */,
+				2257D7CE30B6E55E00DAF7A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2257D7CF30B6E55E00DAF7A5 /* Build configuration list for PBXNativeTarget "KeyVaultTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2257D7D030B6E55E00DAF7A5 /* Debug */,
+				2257D7D130B6E55E00DAF7A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2257D7D230B6E55E00DAF7A5 /* Build configuration list for PBXNativeTarget "KeyVaultUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2257D7D330B6E55E00DAF7A5 /* Debug */,
+				2257D7D430B6E55E00DAF7A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2270CEFF30B837BF00D9D638 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2270CF0030B837BF00D9D638 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2270CEFF30B837BF00D9D638 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		2270CF0230B837BF00D9D638 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2270CEFF30B837BF00D9D638 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2257D7A030B6E55C00DAF7A5 /* Project object */;
+}

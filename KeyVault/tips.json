@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Use long passwords", "detail": "12 or more characters is much harder to crack than 8." },
+  { "id": 2, "title": "Never reuse passwords", "detail": "If one site leaks, a reused password unlocks your other accounts too." },
+  { "id": 3, "title": "Mix character types", "detail": "Combine upper and lower case letters, numbers and symbols." },
+  { "id": 4, "title": "Turn on two-factor login", "detail": "A code from your phone stops attackers who only know the password." },
+  { "id": 5, "title": "Beware of phishing", "detail": "Check the website address before typing a password from a link." },
+  { "id": 6, "title": "Avoid personal info", "detail": "Names, birthdays and phone numbers are easy to guess." }
+]
